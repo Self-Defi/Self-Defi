@@ -60,4 +60,6 @@ Founded by **Jay Johnson**, AI Integration Specialist and Self-Defi founder.
 
 Open to AI integration, implementation, technical collaboration and business automation opportunities.
 
+**Professional correspondence:** [john@self-defi.com](mailto:john@self-defi.com)
+
 [Explore the portfolio](https://self-defi.github.io/B.O.B-Storefront/portfolio) · [Connect on LinkedIn](https://www.linkedin.com/in/john-johnson-646015456) · [Visit Self-Defi](https://self-defi.github.io/)
