@@ -6,7 +6,7 @@ Self-Defi is the parent brand for an independent technology ecosystem founded by
 
 Our objective is to turn emerging technology into systems that solve real operational problems, with clear implementation paths, transparent operating costs and measurable results.
 
-[Website](https://self-defi.github.io/SD-Advisors/) · [Technical Portfolio](https://self-defi.github.io/B.O.B-Storefront/portfolio) · [LinkedIn](https://www.linkedin.com/in/john-johnson-646015456) · [B.O.B.](https://bob.self-defi.com)
+[Website](https://self-defi.github.io/) · [Technical Portfolio](https://self-defi.github.io/B.O.B-Storefront/portfolio) · [LinkedIn](https://www.linkedin.com/in/john-johnson-646015456) · [B.O.B.](https://bob.self-defi.com)
 
 ---
 
@@ -60,4 +60,4 @@ Founded by **Jay Johnson**, AI Integration Specialist and Self-Defi founder.
 
 Open to AI integration, implementation, technical collaboration and business automation opportunities.
 
-[Explore the portfolio](https://self-defi.github.io/B.O.B-Storefront/portfolio) · [Connect on LinkedIn](https://www.linkedin.com/in/john-johnson-646015456) · [Visit Self-Defi](https://self-defi.github.io/SD-Advisors/)
+[Explore the portfolio](https://self-defi.github.io/B.O.B-Storefront/portfolio) · [Connect on LinkedIn](https://www.linkedin.com/in/john-johnson-646015456) · [Visit Self-Defi](https://self-defi.github.io/)
